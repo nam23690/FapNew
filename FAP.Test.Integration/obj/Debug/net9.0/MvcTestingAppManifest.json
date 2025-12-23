@@ -1,0 +1,7 @@
+{
+  "FAP.API.Backend": "D:\\Develop\\fap_be\\FAP.API.Backend",
+  "FAP.Common.Application": "D:\\Develop\\fap_be\\FAP.Common.Application",
+  "FAP.Common.Domain": "D:\\Develop\\fap_be\\FAP.Domain",
+  "FAP.Common.Infrastructure": "D:\\Develop\\fap_be\\FAP.Infrastructure",
+  "FAP.Share.Dtos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Develop\\fap_be\\FAP.Share.Dto"
+}

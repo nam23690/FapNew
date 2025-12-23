@@ -1,0 +1,7 @@
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.csproj.AssemblyReference.cache
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.AssemblyInfoInputs.cache
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.AssemblyInfo.cs
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.csproj.CoreCompileInputs.cache
+D:\Develop\fap_be\FAP.API.Backend\obj\Debug\net9.0\FAP.API.Backend.MvcApplicationPartsAssemblyInfo.cache

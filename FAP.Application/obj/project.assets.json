@@ -1,0 +1,136 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "FAP.Domain/1.0.0": {
+        "type": "project",
+        "framework": "Unsupported,Version=v0.0",
+        "compile": {
+          "bin/placeholder/FAP.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FAP.Domain.dll": {}
+        }
+      },
+      "FAP.Share.Dtos/1.0.0": {
+        "type": "project",
+        "framework": "Unsupported,Version=v0.0",
+        "compile": {
+          "bin/placeholder/FAP.Share.Dtos.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/FAP.Share.Dtos.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FAP.Domain/1.0.0": {
+      "type": "project",
+      "path": "../FAP.Domain/FAP.Domain.csproj",
+      "msbuildProject": "../FAP.Domain/FAP.Domain.csproj"
+    },
+    "FAP.Share.Dtos/1.0.0": {
+      "type": "project",
+      "path": "../FAP.Share.Dto/FAP.Share.Dtos.csproj",
+      "msbuildProject": "../FAP.Share.Dto/FAP.Share.Dtos.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "FAP.Domain >= 1.0.0",
+      "FAP.Share.Dtos >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\nam23\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "projectName": "FAP.Application",
+      "projectPath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "packagesPath": "C:\\Users\\nam23\\.nuget\\packages\\",
+      "outputPath": "D:\\Develop\\fap_be\\FAP.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\nam23\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\Develop\\fap_be\\FAP.Domain\\FAP.Domain.csproj": {
+              "projectPath": "D:\\Develop\\fap_be\\FAP.Domain\\FAP.Domain.csproj"
+            },
+            "D:\\Develop\\fap_be\\FAP.Share.Dto\\FAP.Share.Dtos.csproj": {
+              "projectPath": "D:\\Develop\\fap_be\\FAP.Share.Dto\\FAP.Share.Dtos.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project FAP.Domain is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Project FAP.Domain supports: net9.0 (.NETCoreApp,Version=v9.0)",
+      "libraryId": "FAP.Domain",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project FAP.Share.Dtos is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Project FAP.Share.Dtos supports: net9.0 (.NETCoreApp,Version=v9.0)",
+      "libraryId": "FAP.Share.Dtos",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

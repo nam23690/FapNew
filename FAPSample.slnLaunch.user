@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "FAP.Admin.Web\\FAP.Admin.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FAP.API.Backend\\FAP.API.Backend.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

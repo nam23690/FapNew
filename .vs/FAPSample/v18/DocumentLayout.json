@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Develop\\fap_be\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|d:\\develop\\fap_be\\fap.domain\\entities\\academicstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|solutionrelative:fap.domain\\entities\\academicstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|d:\\develop\\fap_be\\fap.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|solutionrelative:fap.domain\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EAD26B-F7E5-4664-9928-DFFDE7A5BF84}|FAP.Admin.Web\\FAP.Admin.Web.csproj|d:\\develop\\fap_be\\fap.admin.web\\infrastructure\\sessiontokenstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EAD26B-F7E5-4664-9928-DFFDE7A5BF84}|FAP.Admin.Web\\FAP.Admin.Web.csproj|solutionrelative:fap.admin.web\\infrastructure\\sessiontokenstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|d:\\develop\\fap_be\\fap.domain\\domainservices\\prerequisitechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|solutionrelative:fap.domain\\domainservices\\prerequisitechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|d:\\develop\\fap_be\\fap.domain\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1193130-7EC8-4381-9D73-DD0B3A841B9F}|FAP.Domain\\FAP.Common.Domain.csproj|solutionrelative:fap.domain\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{4bcd4392-dbcf-4aa2-9852-01129d229cd8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "FAP.Domain\\Entities\\AuditLog.cs",
+              "ToolTip": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "FAP.Domain\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:27:21.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AcademicStatus.cs",
+              "DocumentMoniker": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\AcademicStatus.cs",
+              "RelativeDocumentMoniker": "FAP.Domain\\Entities\\AcademicStatus.cs",
+              "ToolTip": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\AcademicStatus.cs",
+              "RelativeToolTip": "FAP.Domain\\Entities\\AcademicStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:27:08.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SessionTokenStore.cs",
+              "DocumentMoniker": "D:\\Develop\\fap_be\\FAP.Admin.Web\\Infrastructure\\SessionTokenStore.cs",
+              "RelativeDocumentMoniker": "FAP.Admin.Web\\Infrastructure\\SessionTokenStore.cs",
+              "ToolTip": "D:\\Develop\\fap_be\\FAP.Admin.Web\\Infrastructure\\SessionTokenStore.cs",
+              "RelativeToolTip": "FAP.Admin.Web\\Infrastructure\\SessionTokenStore.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:27:34.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\Room.cs",
+              "RelativeDocumentMoniker": "FAP.Domain\\Entities\\Room.cs",
+              "ToolTip": "D:\\Develop\\fap_be\\FAP.Domain\\Entities\\Room.cs",
+              "RelativeToolTip": "FAP.Domain\\Entities\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:00:22.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PrerequisiteChecker.cs",
+              "DocumentMoniker": "D:\\Develop\\fap_be\\FAP.Domain\\DomainServices\\PrerequisiteChecker.cs",
+              "RelativeDocumentMoniker": "FAP.Domain\\DomainServices\\PrerequisiteChecker.cs",
+              "ToolTip": "D:\\Develop\\fap_be\\FAP.Domain\\DomainServices\\PrerequisiteChecker.cs",
+              "RelativeToolTip": "FAP.Domain\\DomainServices\\PrerequisiteChecker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:00:14.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

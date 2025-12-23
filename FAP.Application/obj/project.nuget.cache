@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "JZvwpf6FgtA=",
+  "success": false,
+  "projectFilePath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project FAP.Domain is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Project FAP.Domain supports: net9.0 (.NETCoreApp,Version=v9.0)",
+      "projectPath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "filePath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "libraryId": "FAP.Domain",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1201",
+      "level": "Error",
+      "message": "Project FAP.Share.Dtos is not compatible with net8.0 (.NETCoreApp,Version=v8.0). Project FAP.Share.Dtos supports: net9.0 (.NETCoreApp,Version=v9.0)",
+      "projectPath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "filePath": "D:\\Develop\\fap_be\\FAP.Application\\FAP.Application.csproj",
+      "libraryId": "FAP.Share.Dtos",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

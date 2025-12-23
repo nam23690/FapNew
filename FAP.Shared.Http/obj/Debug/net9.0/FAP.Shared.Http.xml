@@ -1,0 +1,220 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FAP.Shared.Http</name>
+    </assembly>
+    <members>
+        <member name="T:FAP.Shared.Http.Abstractions.IApiClient">
+            <summary>
+            Base interface for API clients that provides common HTTP operations.
+            This interface follows the Interface Segregation Principle by focusing 
+            on essential HTTP operations without coupling to specific implementations.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.IApiClient.GetAsync``1(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Performs a GET request and deserializes the response.
+            </summary>
+            <typeparam name="T">The type to deserialize the response to.</typeparam>
+            <param name="requestUri">The URI to request.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The deserialized response object.</returns>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.IApiClient.PostAsync``2(System.String,``0,System.Threading.CancellationToken)">
+            <summary>
+            Performs a POST request with a request body and deserializes the response.
+            </summary>
+            <typeparam name="TRequest">The type of the request body.</typeparam>
+            <typeparam name="TResponse">The type to deserialize the response to.</typeparam>
+            <param name="requestUri">The URI to request.</param>
+            <param name="request">The request body object.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The deserialized response object.</returns>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.IApiClient.PostAsync``1(System.String,``0,System.Threading.CancellationToken)">
+            <summary>
+            Performs a POST request with a request body without expecting a response body.
+            </summary>
+            <typeparam name="TRequest">The type of the request body.</typeparam>
+            <param name="requestUri">The URI to request.</param>
+            <param name="request">The request body object.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The HTTP response message.</returns>
+        </member>
+        <member name="T:FAP.Shared.Http.Abstractions.IAuthApi">
+            <summary>
+            Interface for authentication API operations.
+            Separated from IApiClient to follow Single Responsibility Principle.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.IAuthApi.RefreshAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            Refreshes the access token using a refresh token.
+            </summary>
+            <param name="refreshToken">The refresh token to use.</param>
+            <param name="cancellationToken">Cancellation token.</param>
+            <returns>The refresh token result containing new tokens.</returns>
+        </member>
+        <member name="T:FAP.Shared.Http.Abstractions.ITokenStore">
+            <summary>
+            Abstract storage interface for JWT access tokens and refresh tokens.
+            This abstraction allows different implementations (Session, Memory, etc.) 
+            without coupling the HTTP client infrastructure to any specific storage mechanism.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.ITokenStore.GetAccessTokenAsync">
+            <summary>
+            Gets the current access token.
+            </summary>
+            <returns>The access token if available; otherwise, null.</returns>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.ITokenStore.GetRefreshTokenAsync">
+            <summary>
+            Gets the current refresh token.
+            </summary>
+            <returns>The refresh token if available; otherwise, null.</returns>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.ITokenStore.SaveTokensAsync(System.String,System.String)">
+            <summary>
+            Saves the access token and refresh token.
+            </summary>
+            <param name="accessToken">The access token to save.</param>
+            <param name="refreshToken">The refresh token to save.</param>
+        </member>
+        <member name="M:FAP.Shared.Http.Abstractions.ITokenStore.ClearTokensAsync">
+            <summary>
+            Clears both access token and refresh token.
+            </summary>
+        </member>
+        <member name="T:FAP.Shared.Http.Clients.ApiClientBase">
+            <summary>
+            Base class for API clients providing common HTTP operations.
+            Implements the Template Method pattern to provide consistent error handling
+            and response deserialization across all API clients.
+            </summary>
+        </member>
+        <member name="F:FAP.Shared.Http.Clients.ApiClientBase.HttpClient">
+            <summary>
+            Gets the HTTP client instance.
+            </summary>
+        </member>
+        <member name="F:FAP.Shared.Http.Clients.ApiClientBase.JsonOptions">
+            <summary>
+            Gets the JSON serializer options.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.ApiClientBase.#ctor(System.Net.Http.HttpClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:FAP.Shared.Http.Clients.ApiClientBase"/> class.
+            </summary>
+            <param name="httpClient">The HTTP client to use for requests.</param>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.ApiClientBase.GetAsync``1(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.ApiClientBase.PostAsync``2(System.String,``0,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.ApiClientBase.PostAsync``1(System.String,``0,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.ApiClientBase.EnsureSuccessStatusCodeAsync(System.Net.Http.HttpResponseMessage)">
+            <summary>
+            Ensures the response has a success status code, throwing an exception if not.
+            </summary>
+            <param name="response">The HTTP response message.</param>
+            <exception cref="T:System.Net.Http.HttpRequestException">Thrown when the response is not successful.</exception>
+        </member>
+        <member name="T:FAP.Shared.Http.Clients.AuthApiClient">
+            <summary>
+            API client for authentication operations.
+            Implements IAuthApi to provide token refresh functionality.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.AuthApiClient.#ctor(System.Net.Http.HttpClient)">
+            <summary>
+            Initializes a new instance of the <see cref="T:FAP.Shared.Http.Clients.AuthApiClient"/> class.
+            </summary>
+            <param name="httpClient">The HTTP client to use for requests.</param>
+        </member>
+        <member name="M:FAP.Shared.Http.Clients.AuthApiClient.RefreshAsync(System.String,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="T:FAP.Shared.Http.Clients.AuthApiClient.RefreshTokenApiResponse">
+            <summary>
+            Internal class to deserialize API refresh token response.
+            </summary>
+        </member>
+        <member name="T:FAP.Shared.Http.Extensions.ServiceCollectionExtensions">
+            <summary>
+            Extension methods for registering HTTP client services.
+            Provides a clean, centralized way to configure all HTTP client dependencies.
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Extensions.ServiceCollectionExtensions.AddSharedHttpClients(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String)">
+            <summary>
+            Adds shared HTTP client services including JWT handler and authentication API client.
+            </summary>
+            <param name="services">The service collection.</param>
+            <param name="baseAddress">The base address for the API.</param>
+            <returns>The service collection for chaining.</returns>
+            <exception cref="T:System.ArgumentNullException">Thrown when services or baseAddress is null.</exception>
+        </member>
+        <member name="M:FAP.Shared.Http.Extensions.ServiceCollectionExtensions.AddAuthenticatedHttpClient``2(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String)">
+            <summary>
+            Adds a typed HTTP client with JWT authentication support.
+            </summary>
+            <typeparam name="TClient">The client interface type.</typeparam>
+            <typeparam name="TImplementation">The client implementation type.</typeparam>
+            <param name="services">The service collection.</param>
+            <param name="baseAddress">The base address for the API.</param>
+            <returns>The service collection for chaining.</returns>
+        </member>
+        <member name="T:FAP.Shared.Http.Handlers.JwtDelegatingHandler">
+            <summary>
+            HTTP message handler that automatically attaches JWT Bearer tokens to requests
+            and handles token refresh on 401 Unauthorized responses.
+            
+            Architecture Decision:
+            - Does NOT decode JWT tokens (separation of concerns)
+            - Relies on HTTP 401 status code to trigger refresh
+            - Uses ITokenStore abstraction for token persistence
+            - Thread-safe token refresh using SemaphoreSlim
+            </summary>
+        </member>
+        <member name="M:FAP.Shared.Http.Handlers.JwtDelegatingHandler.#ctor(FAP.Shared.Http.Abstractions.ITokenStore,FAP.Shared.Http.Abstractions.IAuthApi)">
+            <summary>
+            Initializes a new instance of the <see cref="T:FAP.Shared.Http.Handlers.JwtDelegatingHandler"/> class.
+            </summary>
+            <param name="tokenStore">The token store for accessing and saving tokens.</param>
+            <param name="authApi">The authentication API client for refreshing tokens.</param>
+        </member>
+        <member name="M:FAP.Shared.Http.Handlers.JwtDelegatingHandler.SendAsync(System.Net.Http.HttpRequestMessage,System.Threading.CancellationToken)">
+            <inheritdoc/>
+        </member>
+        <member name="M:FAP.Shared.Http.Handlers.JwtDelegatingHandler.Dispose(System.Boolean)">
+            <inheritdoc/>
+        </member>
+        <member name="T:FAP.Shared.Http.Models.RefreshTokenResult">
+            <summary>
+            Result of a token refresh operation.
+            Maps to API response structure.
+            </summary>
+        </member>
+        <member name="P:FAP.Shared.Http.Models.RefreshTokenResult.Success">
+            <summary>
+            Gets or sets a value indicating whether the refresh operation was successful.
+            </summary>
+        </member>
+        <member name="P:FAP.Shared.Http.Models.RefreshTokenResult.AccessToken">
+            <summary>
+            Gets or sets the new access token (mapped from API's "Token" property).
+            </summary>
+        </member>
+        <member name="P:FAP.Shared.Http.Models.RefreshTokenResult.RefreshToken">
+            <summary>
+            Gets or sets the new refresh token.
+            </summary>
+        </member>
+    </members>
+</doc>

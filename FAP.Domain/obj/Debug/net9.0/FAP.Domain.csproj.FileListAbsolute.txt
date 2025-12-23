@@ -1,0 +1,4 @@
+D:\Develop\fap_be\FAP.Domain\obj\Debug\net9.0\FAP.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Develop\fap_be\FAP.Domain\obj\Debug\net9.0\FAP.Domain.AssemblyInfoInputs.cache
+D:\Develop\fap_be\FAP.Domain\obj\Debug\net9.0\FAP.Domain.AssemblyInfo.cs
+D:\Develop\fap_be\FAP.Domain\obj\Debug\net9.0\FAP.Domain.csproj.CoreCompileInputs.cache
